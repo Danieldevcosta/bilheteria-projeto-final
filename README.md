@@ -1,7 +1,7 @@
 ## Integrantes
 
 | Nome | Usuário do GitHub | Parte principal |
-| LUIS HENRIQUE ARAUJO BELMONT | Luishenriquebelmont | Desenvolvimento do sistema, testes automatizados e simulação de pedidos concorrentes. |
+| LUIS HENRIQUE ARAUJO BELMONT | Luishenriquebelmont | Desenvolvimento do sistema, testes automatizados e simulação de pedidos concorrentes |
 | Daniel da Costa Bezerril | Danieldevcosta | Desenvolvimento do sistema, testes automatizados e simulação de pedidos concorrentes |
 
 
