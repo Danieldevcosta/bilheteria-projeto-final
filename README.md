@@ -1,7 +1,7 @@
 ## Integrantes
 
 | Nome | Usuário do GitHub | Parte principal |
-| --- | --- | --- |
+| LUIS HENRIQUE ARAUJO BELMONT | Luishenriquebelmont | Desenvolvimento do sistema, testes automatizados e simulação de pedidos concorrentes |
 | Daniel da Costa Bezerril | Danieldevcosta | Desenvolvimento do sistema, testes automatizados e simulação de pedidos concorrentes |
 
 
@@ -53,3 +53,30 @@ Os resultados mostram que o sistema conseguiu atender aos pedidos concorrentes s
 ## Testes automatizados
 
 Todos os testes disponibilizados pelo professor foram aprovados, alcançando 16 de 16 pontos (100%).
+## Rotas da API
+
+| Método | Rota | Descrição |
+| --- | --- | --- |
+| GET | /eventos | Lista os eventos cadastrados e a quantidade de poltronas disponíveis |
+| POST | /reservas | Processa os pedidos de compra de ingressos |
+
+## Códigos de resposta HTTP
+
+| Código | Descrição |
+| --- | --- |
+| 200 | Consulta realizada com sucesso |
+| 201 | Reserva realizada com sucesso |
+| 400 | Dados inválidos |
+| 404 | Evento não encontrado |
+| 409 | Poltrona ocupada |
+| 502 | Falha ou tempo limite de pagamento |
+
+## Exemplo de compra
+
+Uma estudante de 22 anos solicita a poltrona 10 do Festival de Música.
+
+O preço original do ingresso é R$ 80,00. Com a meia-entrada, o valor passa para R$ 40,00. Após acrescentar a taxa de serviço de 10%, o total da compra fica em R$ 44,00.
+
+Se outro cliente tentar comprar a mesma poltrona, o sistema retorna o status HTTP 409, impedindo uma segunda cobrança.
+
+Caso o pagamento falhe ou ultrapasse o tempo limite, a poltrona é liberada e fica disponível para uma nova compra.
