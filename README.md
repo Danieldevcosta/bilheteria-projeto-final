@@ -1,13 +1,10 @@
-
-# Bilheteria concorrente
-
-Link do vídeo: PENDENTE
-
 ## Integrantes
 
 | Nome | Usuário do GitHub | Parte principal |
 | --- | --- | --- |
-| Preencher | Preencher | Preencher |
+| Daniel da Costa Bezerril | Danieldevcosta | Desenvolvimento do sistema, testes automatizados e simulação de pedidos concorrentes |
+
+
 
 ## Execução
 
